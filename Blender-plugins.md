@@ -11,3 +11,15 @@ https://docs.blender.org/manual/en/dev/preferences/addons.html
 4. Every object must have a material with a texture  
 5. Texture files names must be lower case  
 5. Before exporting, select the root object
+
+**Materials**  
+Combat Mission uses OpenGL fixed function lighting model to render most objects.  
+FinalColor = I_ambient + I_diffuse + I_specular = I_a * K_a + I_d * K_d + I_s * K_s(R * V)^n  
+Where:  
+K_a = GL_AMBIENT  
+K_d = GL_DIFFUSE  
+K_s = GL_SPECULAR  
+n = GL_SHININESS  
+
+The exporter script sets K_a to (1,1,1,1), K_d to Diffuse
+
