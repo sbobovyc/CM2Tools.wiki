@@ -21,5 +21,7 @@ K_d = GL_DIFFUSE
 K_s = GL_SPECULAR  
 n = GL_SHININESS  
 
-The exporter script sets K_a to (1,1,1,1), K_d to Blender's Diffuse color, K_s to Blender's Specular color, and maps Blender's Specular Hardness to n. Specular Hardness maps 0 to most glossy and 511 is most dull.
+The exporter script sets K_a to (1,1,1,1), K_d to Blender's Diffuse color, K_s to Blender's Specular color, and maps Blender's Specular Hardness to n. Specular Hardness maps 0 to most glossy and 511 is most dull.  
 
+**Tagged textures**  
+Normal maps
