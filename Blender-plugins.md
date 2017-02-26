@@ -13,7 +13,7 @@ https://docs.blender.org/manual/en/dev/preferences/addons.html
 5. Before exporting, select the root object
 
 **Materials**  
-Combat Mission uses OpenGL fixed function lighting model to render most objects.  
+Combat Mission uses OpenGL fixed function lighting model to render objects when shaders are off.  
 FinalColor = I_ambient + I_diffuse + I_specular = I_a * K_a + I_d * K_d + I_s * K_s(R * V)^n  
 Where:  
 K_a = GL_AMBIENT  
