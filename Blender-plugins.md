@@ -1,3 +1,7 @@
+**Video tutorials**
+Installing Blender plugins and importer demo (https://youtu.be/lkbTOSIrNV0)  
+
+
 **Installing the plugins**  
 1. Download the zipped version of the source code (https://github.com/sbobovyc/CM2Tools/archive/master.zip)  
 2. Unzip  
