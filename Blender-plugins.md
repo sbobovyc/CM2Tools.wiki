@@ -1,5 +1,6 @@
 **Video tutorials**  
 [Installing Blender plugins and importer demo](https://youtu.be/lkbTOSIrNV0)  
+[Creating and Exporting Weapon Model with Blender plugins ](https://youtu.be/MXVAMaELSao)
 
 
 **Installing the plugins**  
