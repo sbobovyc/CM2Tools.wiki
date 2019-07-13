@@ -10,12 +10,13 @@
 https://docs.blender.org/manual/en/dev/preferences/addons.html
 
 **Exporting checklist**  
-1. MDR format requires that a vertex is assigned only one texture coordinate  
-2. MDR format requires that parent/child relationship exists between meshes  
-3. Empty arrow objects should be used for anchor points (muzzle, ejection, etc)  
-4. Every object must have a material with a texture  
-5. Texture files names must be lower case  
-5. Before exporting, select the root object
+1. All faces must be triangles
+2. MDR format requires that a vertex is assigned only one texture coordinate  
+3. MDR format requires that parent/child relationship exists between meshes  
+4. Empty arrow objects should be used for anchor points (muzzle, ejection, etc)  
+5. Every object must have a material with a texture  
+6. Texture files names must be lower case  
+7. Before exporting, select the root object
 
 **Materials**  
 Combat Mission uses OpenGL fixed function lighting model to render objects when shaders are off.  
