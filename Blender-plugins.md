@@ -47,5 +47,51 @@ sbobovyc@terra:~/Documents$ identify tree-1-leaves2.bmp
 tree-1-leaves2.bmp BMP3 1024x1024 1024x1024+0+0 8-bit sRGB 4.194MB 0.030u 0:00.019
 ```
 
+Some texture contain a single bit alpha channel
+```
+C:\Users\sbobovyc\uaz469> identify -verbose .\uaz-469-canvas.bmp
+Image:
+  Filename: .\uaz-469-canvas.bmp
+  Format: BMP3 (Microsoft Windows bitmap image (V3))
+  Class: DirectClass
+  Geometry: 1024x1024+0+0
+  Resolution: 28.34x28.34
+  Print size: 36.1327x36.1327
+  Units: PixelsPerCentimeter
+  Colorspace: sRGB
+  Type: TrueColorAlpha
+  Base type: Undefined
+  Endianness: Undefined
+  Depth: 8-bit
+  Channel depth:
+    Red: 8-bit
+    Green: 8-bit
+    Blue: 8-bit
+    Alpha: 1-bit
+```
+
+Some have 8 bit alpha:
+```
+ C:\Users\sbobovyc\uaz469> identify -verbose .\uaz-469-window.bmp
+Image:
+  Filename: .\uaz-469-window.bmp
+  Format: BMP3 (Microsoft Windows bitmap image (V3))
+  Class: DirectClass
+  Geometry: 64x128+0+0
+  Resolution: 28.34x28.34
+  Print size: 2.25829x4.51658
+  Units: PixelsPerCentimeter
+  Colorspace: sRGB
+  Type: PaletteAlpha
+  Base type: Undefined
+  Endianness: Undefined
+  Depth: 8-bit
+  Channel depth:
+    Red: 8-bit
+    Green: 8-bit
+    Blue: 8-bit
+    Alpha: 8-bit
+```
+
 **Tagged textures**  
 Normal maps
